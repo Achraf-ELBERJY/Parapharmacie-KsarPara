@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Panier — KsarPara</title>
+    <link rel="icon" type="image/png" href="../images/imgprojet/logoksarpara-removebg-preview.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/stylepanier.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header">
+    <div class="header-topbar">
+        <a href="../index.html" class="logo">Ksar<span>Para</span></a>
+        <nav class="top-nav">
+            <a href="contact.html"><img src="../images/imgprojet/logocontaaact-removebg-preview.png" alt=""><span>Nous contacter</span></a>
+            <a href="compte.html"><img src="../images/imgprojet/logopersonne.png" alt=""><span>Mon compte</span></a>
+            <a href="panier.html"><img src="../images/imgprojet/117641.png" alt=""><span>Mon panier</span><span class="cart-badge" id="header-badge">3</span></a>
+        </nav>
+    </div>
+    <div class="search-row">
+        <div class="search-wrapper">
+            <svg class="search-icon" viewBox="0 0 20 20" fill="none"><circle cx="9" cy="9" r="6" stroke="white" stroke-width="1.8"/><path d="M13.5 13.5L17 17" stroke="white" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <input type="text" placeholder="Rechercher un produit, une marque...">
+        </div>
+        <button class="search-btn">Rechercher</button>
+    </div>
+    <nav class="category-nav">
+        <a href="../index.html"><img src="../images/imgprojet/home.png" alt=""> Accueil</a>
+        <a href="visage.html">Visage</a>
+        <a href="corps.html">Corps</a>
+        <a href="cheveux.html">Cheveux</a>
+        <a href="dentaire.html">Dentaire</a>
+        <a href="solaire.html">Solaire</a>
+        <a href="bebe.html">Bébé</a>
+        <a href="aromatherapie.html">Aromathérapie</a>
+        <a href="naturel-bio.html">Naturel-Bio</a>
+    </nav>
+</header>
+
+<!-- ===== BANNER ===== -->
+<div class="page-banner">
+    <div class="page-banner-icon">🛒</div>
+    <div>
+        <h1>Mon Panier</h1>
+        <p>Vérifiez vos articles et finalisez votre commande</p>
+    </div>
+</div>
+
+<!-- ===== BREADCRUMB ===== -->
+<div class="breadcrumb">
+    <a href="../index.html">Accueil</a>
+    <span>/</span>
+    <span>Mon Panier</span>
+</div>
+
+<!-- ===== STEPPER ===== -->
+<div class="stepper-wrapper" id="stepper-wrapper">
+    <div class="stepper">
+        <div class="step active" id="step-1">
+            <div class="step-circle">1</div>
+            <div class="step-label">Mon Panier</div>
+        </div>
+        <div class="step" id="step-2">
+            <div class="step-circle">2</div>
+            <div class="step-label">Livraison</div>
+        </div>
+        <div class="step" id="step-3">
+            <div class="step-circle">3</div>
+            <div class="step-label">Paiement</div>
+        </div>
+    </div>
+</div>
+
+<!-- ===== CONFIRMATION ===== -->
+<div class="confirmation-page" id="confirmation-page">
+    <div class="confirm-icon">✅</div>
+    <h2>Commande confirmée !</h2>
+    <p>Merci pour votre commande. Vous recevrez un e-mail de confirmation à <strong>votre@email.com</strong> avec tous les détails.</p>
+    <p>Votre numéro de commande :</p>
+    <div class="order-ref">#KP-2024-00847</div>
+    <p style="font-size:13px; color:#888780;">Livraison estimée : <strong style="color:#1a2e14;">2 à 4 jours ouvrables</strong></p>
+    <div class="confirm-actions" style="margin-top: 32px;">
+        <a href="../index.html" class="btn-confirm-primary">Continuer mes achats</a>
+        <a href="compte.html" class="btn-confirm-secondary">Voir mes commandes</a>
+    </div>
+</div>
+
+<!-- ===== MAIN LAYOUT ===== -->
+<div class="cart-layout" id="cart-layout">
+
+    <!-- ======== COLONNE GAUCHE ======== -->
+    <div class="cart-left">
+
+        <!-- ÉTAPE 1 : PANIER -->
+        <div class="step-page active" id="page-1">
+            <div class="section-card">
+                <div class="section-card-header">
+                    <h2>Articles (<span id="item-count">3</span>)</h2>
+                </div>
+                <div class="section-card-body" id="cart-items-container">
+
+                    <!-- Article 1 -->
+                    <div class="cart-item" data-id="1" data-price="137" data-old="205">
+                        <img class="cart-item-img" src="../images/imgprojet/soleilbiafine.jpeg" alt="Soleil Biafine">
+                        <div class="cart-item-info">
+                            <div class="cart-item-brand">Biafine</div>
+                            <div class="cart-item-name">Soleil Biafine — Émulsion solaire visage SPF50</div>
+                            <div class="cart-item-desc">Référence : BF-SOL-SPF50</div>
+                            <div class="cart-item-actions">
+                                <div class="qty-control">
+                                    <button class="qty-btn" onclick="changeQty(1, -1)">−</button>
+                                    <div class="qty-display" id="qty-1">1</div>
+                                    <button class="qty-btn" onclick="changeQty(1, 1)">+</button>
+                                </div>
+                                <button class="remove-btn" onclick="removeItem(1)">🗑 Supprimer</button>
+                            </div>
+                        </div>
+                        <div class="cart-item-price">
+                            <div class="old">205dh</div>
+                            <div class="current" id="price-1">137dh</div>
+                            <div class="saving">−33%</div>
+                        </div>
+                    </div>
+
+                    <!-- Article 2 -->
+                    <div class="cart-item" data-id="2" data-price="199" data-old="290">
+                        <img class="cart-item-img" src="../images/imgprojet/vichynormadrem.jpeg" alt="Vichy Normaderm">
+                        <div class="cart-item-info">
+                            <div class="cart-item-brand">Vichy</div>
+                            <div class="cart-item-name">Vichy Normaderm — Phytosolution Anti-Imperfections</div>
+                            <div class="cart-item-desc">Référence : VC-NORM-50ML</div>
+                            <div class="cart-item-actions">
+                                <div class="qty-control">
+                                    <button class="qty-btn" onclick="changeQty(2, -1)">−</button>
+                                    <div class="qty-display" id="qty-2">1</div>
+                                    <button class="qty-btn" onclick="changeQty(2, 1)">+</button>
+                                </div>
+                                <button class="remove-btn" onclick="removeItem(2)">🗑 Supprimer</button>
+                            </div>
+                        </div>
+                        <div class="cart-item-price">
+                            <div class="old">290dh</div>
+                            <div class="current" id="price-2">199dh</div>
+                            <div class="saving">−31%</div>
+                        </div>
+                    </div>
+
+                    <!-- Article 3 -->
+                    <div class="cart-item" data-id="3" data-price="95" data-old="150">
+                        <img class="cart-item-img" src="../images/imgprojet/puractil.jpeg" alt="Puractil">
+                        <div class="cart-item-info">
+                            <div class="cart-item-brand">Puractil</div>
+                            <div class="cart-item-name">Puractil Triple Action — Cheveux, peau & ongles</div>
+                            <div class="cart-item-desc">Référence : PUR-TAC-30CP</div>
+                            <div class="cart-item-actions">
+                                <div class="qty-control">
+                                    <button class="qty-btn" onclick="changeQty(3, -1)">−</button>
+                                    <div class="qty-display" id="qty-3">1</div>
+                                    <button class="qty-btn" onclick="changeQty(3, 1)">+</button>
+                                </div>
+                                <button class="remove-btn" onclick="removeItem(3)">🗑 Supprimer</button>
+                            </div>
+                        </div>
+                        <div class="cart-item-price">
+                            <div class="old">150dh</div>
+                            <div class="current" id="price-3">95dh</div>
+                            <div class="saving">−37%</div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Code promo -->
+                <div style="padding: 0 24px 20px;">
+                    <div class="coupon-row">
+                        <input class="coupon-input" type="text" placeholder="Code promo (ex: KSAR10)">
+                        <button class="coupon-btn">Appliquer</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ÉTAPE 2 : LIVRAISON -->
+        <div class="step-page" id="page-2">
+            <div class="section-card" style="margin-bottom:20px;">
+                <div class="section-card-header">
+                    <h2>Mode de livraison</h2>
+                </div>
+                <div class="section-card-body">
+                    <div class="delivery-options">
+                        <label class="delivery-option selected">
+                            <input type="radio" name="delivery" value="standard" checked onchange="selectDelivery(this)">
+                            <div class="delivery-option-info">
+                                <div class="delivery-option-name">🚚 Livraison standard</div>
+                                <div class="delivery-option-desc">3 à 5 jours ouvrables — Partout au Maroc</div>
+                            </div>
+                            <div class="delivery-option-price">Gratuit</div>
+                        </label>
+                        <label class="delivery-option">
+                            <input type="radio" name="delivery" value="express" onchange="selectDelivery(this)">
+                            <div class="delivery-option-info">
+                                <div class="delivery-option-name">⚡ Livraison express</div>
+                                <div class="delivery-option-desc">24 à 48h — Rabat, Casablanca, Tanger</div>
+                            </div>
+                            <div class="delivery-option-price">35dh</div>
+                        </label>
+                        <label class="delivery-option">
+                            <input type="radio" name="delivery" value="pickup" onchange="selectDelivery(this)">
+                            <div class="delivery-option-info">
+                                <div class="delivery-option-name">🏪 Retrait en magasin</div>
+                                <div class="delivery-option-desc">179 hay sidi kamel, Ksar El-Kébir — Dès demain</div>
+                            </div>
+                            <div class="delivery-option-price">Gratuit</div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <div class="section-card-header">
+                    <h2>Adresse de livraison</h2>
+                </div>
+                <div class="section-card-body">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label>Prénom</label>
+                            <input type="text" placeholder="Votre prénom">
+                        </div>
+                        <div class="form-group">
+                            <label>Nom</label>
+                            <input type="text" placeholder="Votre nom">
+                        </div>
+                        <div class="form-group full">
+                            <label>Adresse</label>
+                            <input type="text" placeholder="Numéro et nom de rue">
+                        </div>
+                        <div class="form-group">
+                            <label>Ville</label>
+                            <select>
+                                <option value="">Sélectionner...</option>
+                                <option>Rabat</option>
+                                <option>Casablanca</option>
+                                <option>Tanger</option>
+                                <option>Fès</option>
+                                <option>Marrakech</option>
+                                <option>Agadir</option>
+                                <option>Ksar El-Kébir</option>
+                                <option>Larache</option>
+                                <option>Autre</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Code Postal</label>
+                            <input type="text" placeholder="Ex: 90000">
+                        </div>
+                        <div class="form-group full">
+                            <label>Téléphone</label>
+                            <input type="tel" placeholder="06 XX XX XX XX">
+                        </div>
+                        <div class="form-group full">
+                            <label>Note pour le livreur (optionnel)</label>
+                            <input type="text" placeholder="Ex: Sonner 2 fois, code d'entrée...">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ÉTAPE 3 : PAIEMENT -->
+        <div class="step-page" id="page-3">
+            <div class="section-card">
+                <div class="section-card-header">
+                    <h2>Mode de paiement</h2>
+                </div>
+                <div class="section-card-body">
+                    <div class="payment-methods">
+
+                        <label class="payment-method selected" onclick="showCardFields(true)">
+                            <input type="radio" name="payment" value="card" checked>
+                            <div class="payment-method-icon">💳</div>
+                            <div class="payment-method-info">
+                                <div class="payment-method-name">Carte bancaire</div>
+                                <div class="payment-method-desc">Visa, Mastercard — Paiement sécurisé SSL</div>
+                            </div>
+                        </label>
+
+                        <!-- Champs carte -->
+                        <div class="card-fields visible" id="card-fields">
+                            <div class="form-group" style="margin-bottom:14px;">
+                                <label>Numéro de carte</label>
+                                <input type="text" placeholder="1234 5678 9012 3456" maxlength="19" oninput="formatCard(this)">
+                            </div>
+                            <div class="card-row">
+                                <div class="form-group" style="flex:1;">
+                                    <label>Date d'expiration</label>
+                                    <input type="text" placeholder="MM / AA" maxlength="7" oninput="formatExpiry(this)">
+                                </div>
+                                <div class="form-group" style="flex:1;">
+                                    <label>CVV</label>
+                                    <input type="text" placeholder="123" maxlength="3">
+                                </div>
+                            </div>
+                            <div class="form-group" style="margin-top:14px; margin-bottom:0;">
+                                <label>Nom sur la carte</label>
+                                <input type="text" placeholder="NOM PRENOM">
+                            </div>
+                        </div>
+
+                        <label class="payment-method" onclick="showCardFields(false)">
+                            <input type="radio" name="payment" value="cash">
+                            <div class="payment-method-icon">💵</div>
+                            <div class="payment-method-info">
+                                <div class="payment-method-name">Paiement à la livraison</div>
+                                <div class="payment-method-desc">Payez en espèces à la réception de votre colis</div>
+                            </div>
+                        </label>
+
+                        <label class="payment-method" onclick="showCardFields(false)">
+                            <input type="radio" name="payment" value="virement">
+                            <div class="payment-method-icon">🏦</div>
+                            <div class="payment-method-info">
+                                <div class="payment-method-name">Virement bancaire</div>
+                                <div class="payment-method-desc">Recevez nos coordonnées bancaires par e-mail</div>
+                            </div>
+                        </label>
+
+                    </div>
+
+                    <div class="security-badges">
+                        <div class="security-badge"><div class="security-badge-icon">🔒</div> Paiement 100% sécurisé</div>
+                        <div class="security-badge"><div class="security-badge-icon">✅</div> Données chiffrées SSL</div>
+                        <div class="security-badge"><div class="security-badge-icon">🛡</div> Protection acheteur</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ======== COLONNE DROITE : RÉSUMÉ ======== -->
+    <div class="order-summary">
+        <div class="summary-card">
+            <div class="summary-header">
+                <h3>Résumé de commande</h3>
+            </div>
+            <div class="summary-body">
+
+                <!-- Barre livraison gratuite -->
+                <div class="free-delivery-bar">
+                    <p>🎉 Plus que <strong>44dh</strong> pour la livraison gratuite !</p>
+                    <div class="progress-bar"><div class="progress-fill"></div></div>
+                </div>
+
+                <!-- Toggle mini-articles -->
+                <button class="toggle-items" onclick="toggleMiniItems()">
+                    <span id="toggle-label">▼ Voir les articles (3)</span>
+                </button>
+                <div class="mini-items" id="mini-items">
+                    <div class="mini-item">
+                        <img class="mini-item-img" src="../images/imgprojet/soleilbiafine.jpeg" alt="">
+                        <div class="mini-item-name">Soleil Biafine SPF50<br><span class="mini-item-qty">Qté : <span id="mini-qty-1">1</span></span></div>
+                        <div class="mini-item-price" id="mini-price-1">137dh</div>
+                    </div>
+                    <div class="mini-item">
+                        <img class="mini-item-img" src="../images/imgprojet/vichynormadrem.jpeg" alt="">
+                        <div class="mini-item-name">Vichy Normaderm<br><span class="mini-item-qty">Qté : <span id="mini-qty-2">1</span></span></div>
+                        <div class="mini-item-price" id="mini-price-2">199dh</div>
+                    </div>
+                    <div class="mini-item">
+                        <img class="mini-item-img" src="../images/imgprojet/puractil.jpeg" alt="">
+                        <div class="mini-item-name">Puractil Triple Action<br><span class="mini-item-qty">Qté : <span id="mini-qty-3">1</span></span></div>
+                        <div class="mini-item-price" id="mini-price-3">95dh</div>
+                    </div>
+                </div>
+
+                <div class="summary-line">
+                    <span class="label">Sous-total</span>
+                    <span class="value" id="subtotal">431dh</span>
+                </div>
+                <div class="summary-line saving">
+                    <span class="label">Économies</span>
+                    <span class="value" id="savings">−214dh</span>
+                </div>
+                <div class="summary-line free">
+                    <span class="label">Livraison</span>
+                    <span class="value" id="delivery-cost">Gratuite</span>
+                </div>
+                <div class="summary-divider"></div>
+                <div class="summary-total">
+                    <span class="label">Total</span>
+                    <span class="amount" id="total-amount">431 <span>dh</span></span>
+                </div>
+            </div>
+            <div class="summary-footer">
+                <button class="btn-main" id="main-btn" onclick="nextStep()">
+                    <span id="btn-label">Passer à la livraison</span> →
+                </button>
+                <button class="btn-back" id="back-btn" onclick="prevStep()" style="display:none;">
+                    ← Retour
+                </button>
+                <p class="secure-note">Paiement sécurisé & données protégées</p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<!-- ===== INFO BAR ===== -->
+<div class="info-bar">
+    <div class="info-item">
+        <div class="info-icon"><img src="../images/imgprojet/logo-removebg-preview (2).png" alt="Experts"></div>
+        <div><div class="info-title">Nos Experts</div><div class="info-sub">Pharmaciens & dermo-conseillères</div></div>
+    </div>
+    <div class="info-item">
+        <div class="info-icon"><img src="../images/imgprojet/levraison.png" alt="Livraison"></div>
+        <div><div class="info-title">0 DH Livraison</div><div class="info-sub">Dès 200dh d'achat</div></div>
+    </div>
+    <div class="info-item">
+        <div class="info-icon"><img src="../images/imgprojet/logopersonne.png" alt="Paiement"></div>
+        <div><div class="info-title">Paiement Sécurisé</div><div class="info-sub">CMI & PayZone acceptés</div></div>
+    </div>
+    <div class="info-item">
+        <div class="info-icon"><img src="../images/imgprojet/117641.png" alt="Retours"></div>
+        <div><div class="info-title">Retours Faciles</div><div class="info-sub">Sous 14 jours</div></div>
+    </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+    <div class="footer-grid">
+        <div class="footer-col">
+            <img src="../images/imgprojet/logoksarpara-removebg-preview.png" alt="KsarPara" class="footer-logo">
+            <h4>KsarPara</h4>
+            <p>Grand site e-commerce de livraison de produits parapharmacie au Maroc, avec plus de 10 000 articles.</p>
+        </div>
+        <div class="footer-col">
+            <h4>ksarpara.ma</h4>
+            <ul>
+                <li><a href="#">Conditions Générales de Vente</a></li>
+                <li><a href="#">Livraison</a></li>
+                <li><a href="#">Paiement Sécurisé</a></li>
+                <li><a href="#">Mentions Légales</a></li>
+                <li><a href="#">À propos de nous</a></li>
+                <li><a href="#">Notre Blog</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Nous Contacter</h4>
+            <div class="footer-contact-item"><img src="../images/imgprojet/home.png" alt=""><span>179 hay sidi kamel, route Rabat, Ksar El-Kébir</span></div>
+            <div class="footer-contact-item"><img src="../images/imgprojet/tele-removebg-preview (1).png" alt=""><span>0650339307</span></div>
+            <div class="footer-contact-item"><img src="../images/imgprojet/images-removebg-preview (1).png" alt=""><span>contact@ksarpara.ma</span></div>
+        </div>
+        <div class="footer-col">
+            <h4>Localisation</h4>
+            <div class="footer-map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3236.1949174931184!2d-5.9064546!3d34.9920414!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd0a4d705ee71e09%3A0x137d46a73822f512!2sKsar%20Para!5e0!3m2!1sen!2sma!4v1699727528531!5m2!1sen!2sma" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2024 ksarpara.ma — Tous droits réservés</p>
+        <div class="social-links">
+            <a href="https://www.facebook.com/achraf.elberjy" class="social-link">f</a>
+            <a href="https://www.linkedin.com/in/achraf-el-berjy/" class="social-link">in</a>
+            <a href="https://www.instagram.com/_achraf_elberjy_/" class="social-link">ig</a>
+        </div>
+    </div>
+</footer>
+
+<!-- ===== JAVASCRIPT ===== -->
+<script>
+    // ===== DATA =====
+    const items = {
+        1: { price: 137, qty: 1 },
+        2: { price: 199, qty: 1 },
+        3: { price: 95,  qty: 1 }
+    };
+    const oldPrices = { 1: 205, 2: 290, 3: 150 };
+
+    let currentStep = 1;
+    let miniVisible = true;
+    let deliveryCost = 0;
+
+    // ===== QTY =====
+    function changeQty(id, delta) {
+        const newQty = items[id].qty + delta;
+        if (newQty < 1) return;
+        items[id].qty = newQty;
+        document.getElementById('qty-' + id).textContent = newQty;
+        document.getElementById('mini-qty-' + id).textContent = newQty;
+        const lineTotal = items[id].price * newQty;
+        document.getElementById('price-' + id).textContent = lineTotal + 'dh';
+        document.getElementById('mini-price-' + id).textContent = lineTotal + 'dh';
+        updateTotals();
+    }
+
+    function removeItem(id) {
+        const el = document.querySelector('[data-id="' + id + '"]');
+        if (el) el.remove();
+        delete items[id];
+        const count = Object.keys(items).length;
+        document.getElementById('item-count').textContent = count;
+        document.getElementById('toggle-label').textContent =
+            (miniVisible ? '▼' : '▶') + ' Voir les articles (' + count + ')';
+        const miniEl = document.querySelector('.mini-item:has(#mini-price-' + id + ')');
+        if (miniEl) miniEl.remove();
+        updateTotals();
+    }
+
+    function updateTotals() {
+        let subtotal = 0, oldTotal = 0;
+        for (const id in items) {
+            subtotal += items[id].price * items[id].qty;
+            oldTotal += oldPrices[id] * items[id].qty;
+        }
+        const savings = oldTotal - subtotal;
+        const total = subtotal + deliveryCost;
+
+        document.getElementById('subtotal').textContent = subtotal + 'dh';
+        document.getElementById('savings').textContent = '−' + savings + 'dh';
+        document.getElementById('total-amount').innerHTML = total + ' <span>dh</span>';
+        document.getElementById('delivery-cost').textContent = deliveryCost === 0 ? 'Gratuite' : deliveryCost + 'dh';
+
+        // Progress bar livraison gratuite
+        const needed = 200;
+        const pct = Math.min((subtotal / needed) * 100, 100);
+        document.querySelector('.progress-fill').style.width = pct + '%';
+        const remaining = Math.max(needed - subtotal, 0);
+        document.querySelector('.free-delivery-bar p').innerHTML =
+            remaining > 0
+            ? '🎉 Plus que <strong>' + remaining + 'dh</strong> pour la livraison gratuite !'
+            : '🎉 Vous bénéficiez de la <strong>livraison gratuite</strong> !';
+
+        // Badge header
+        let totalQty = 0;
+        for (const id in items) totalQty += items[id].qty;
+        document.getElementById('header-badge').textContent = totalQty;
+    }
+
+    // ===== TOGGLE MINI ITEMS =====
+    function toggleMiniItems() {
+        miniVisible = !miniVisible;
+        document.getElementById('mini-items').style.display = miniVisible ? 'block' : 'none';
+        const count = Object.keys(items).length;
+        document.getElementById('toggle-label').textContent =
+            (miniVisible ? '▼' : '▶') + ' Voir les articles (' + count + ')';
+    }
+
+    // ===== STEPPER =====
+    const btnLabels = ['Passer à la livraison', 'Passer au paiement', 'Confirmer la commande'];
+
+    function nextStep() {
+        if (currentStep < 3) {
+            document.getElementById('page-' + currentStep).classList.remove('active');
+            document.getElementById('step-' + currentStep).classList.remove('active');
+            document.getElementById('step-' + currentStep).classList.add('done');
+            document.getElementById('step-' + currentStep).querySelector('.step-circle').textContent = '✓';
+            currentStep++;
+            document.getElementById('page-' + currentStep).classList.add('active');
+            document.getElementById('step-' + currentStep).classList.add('active');
+            document.getElementById('btn-label').textContent = btnLabels[currentStep - 1];
+            document.getElementById('back-btn').style.display = 'block';
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        } else {
+            // Confirmation
+            document.getElementById('cart-layout').style.display = 'none';
+            document.getElementById('stepper-wrapper').style.display = 'none';
+            document.querySelector('.page-banner').style.display = 'none';
+            document.querySelector('.breadcrumb').style.display = 'none';
+            document.getElementById('confirmation-page').classList.add('active');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    }
+
+    function prevStep() {
+        if (currentStep > 1) {
+            document.getElementById('page-' + currentStep).classList.remove('active');
+            document.getElementById('step-' + currentStep).classList.remove('active');
+            currentStep--;
+            document.getElementById('page-' + currentStep).classList.add('active');
+            document.getElementById('step-' + currentStep).classList.remove('done');
+            document.getElementById('step-' + currentStep).classList.add('active');
+            document.getElementById('step-' + currentStep).querySelector('.step-circle').textContent = currentStep;
+            document.getElementById('btn-label').textContent = btnLabels[currentStep - 1];
+            if (currentStep === 1) document.getElementById('back-btn').style.display = 'none';
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    }
+
+    // ===== DELIVERY =====
+    function selectDelivery(radio) {
+        document.querySelectorAll('.delivery-option').forEach(opt => opt.classList.remove('selected'));
+        radio.closest('.delivery-option').classList.add('selected');
+        deliveryCost = radio.value === 'express' ? 35 : 0;
+        updateTotals();
+    }
+
+    // ===== PAYMENT =====
+    function showCardFields(show) {
+        document.getElementById('card-fields').className = 'card-fields' + (show ? ' visible' : '');
+        document.querySelectorAll('.payment-method').forEach(m => m.classList.remove('selected'));
+        event.currentTarget.classList.add('selected');
+    }
+
+    // ===== FORMAT CARTE =====
+    function formatCard(input) {
+        let val = input.value.replace(/\D/g, '').substring(0, 16);
+        input.value = val.replace(/(.{4})/g, '$1 ').trim();
+    }
+
+    function formatExpiry(input) {
+        let val = input.value.replace(/\D/g, '').substring(0, 4);
+        if (val.length >= 2) val = val.substring(0, 2) + ' / ' + val.substring(2);
+        input.value = val;
+    }
+
+    // Init
+    updateTotals();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KsarPara</title>
+    <link rel="icon" type="image/png" href="./images/imgprojet/logoksarpara-removebg-preview.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header">
+
+    <!-- Topbar : logo + liens -->
+    <div class="header-topbar">
+        <a href="index.html" class="logo">Ksar<span>Para</span></a>
+        <nav class="top-nav">
+            <a href="./pages/contact.html">
+                <img src="images/imgprojet/logocontaaact-removebg-preview.png" alt="">
+                <span>Nous contacter</span>
+            </a>
+            <a href="./pages/compte.html">
+                <img src="images/imgprojet/logopersonne.png" alt="">
+                <span>Mon compte</span>
+            </a>
+            <a href="./pages/panier.html">
+                <img src="images/imgprojet/117641.png" alt="">
+                <span>Mon panier</span>
+                <span class="cart-badge">0</span>
+            </a>
+        </nav>
+    </div>
+
+    <!-- Barre de recherche -->
+    <div class="search-row">
+        <div class="search-wrapper">
+            <svg class="search-icon" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="9" cy="9" r="6" stroke="white" stroke-width="1.8"/>
+                <path d="M13.5 13.5L17 17" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <input type="text" placeholder="Rechercher un produit, une marque...">
+        </div>
+        <button class="search-btn">Rechercher</button>
+    </div>
+
+    <!-- Navigation catégories -->
+    <nav class="category-nav">
+        <a href="index.html" class="active">
+            <img src="images/imgprojet/home.png" alt="Accueil"> Accueil
+        </a>
+        <a href="./pages/visage.html">Visage</a>
+        <a href="./pages/corps.html">Corps</a>
+        <a href="./pages/cheveux.html">Cheveux</a>
+        <a href="./pages/dentaire.html">Dentaire</a>
+        <a href="./pages/solaire.html">Solaire</a>
+        <a href="./pages/bebe.html">Bébé</a>
+        <a href="./pages/aromatherapie.html">Aromathérapie</a>
+        <a href="./pages/naturel-bio.html">Naturel-Bio</a>
+    </nav>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+    <div class="hero-text">
+        <h1>Votre parapharmacie<br><em>en ligne au Maroc</em></h1>
+        <p>Plus de 10 000 produits livrés partout au Maroc.<br>
+           Experts pharmaciens et dermo-conseillères à votre service.</p>
+        <a href="./pages/corps.html" class="hero-btn">Voir les promotions</a>
+    </div>
+    <div class="hero-badges">
+        <div class="promo-badge">
+            <span class="discount">-33%</span>
+            <span class="label">Soleil Biafine</span>
+        </div>
+        <div class="promo-badge">
+            <span class="discount">-31%</span>
+            <span class="label">Vichy</span>
+        </div>
+        <div class="promo-badge">
+            <span class="discount">-37%</span>
+            <span class="label">Puractil</span>
+        </div>
+        <div class="promo-badge">
+            <span class="discount">-25%</span>
+            <span class="label">Vitis</span>
+        </div>
+    </div>
+</section>
+
+<!-- ===== SLIDER ===== -->
+<div class="slider-section">
+    <div class="slider">
+        <div class="slides">
+            <div class="slide"><img src="images/imgprojet/imgpro8.jpg" alt="Promotion 1"></div>
+            <div class="slide"><img src="images/imgprojet/imgpro2.jpg" alt="Promotion 2"></div>
+            <div class="slide"><img src="images/imgprojet/imgpro6.jpg" alt="Promotion 3"></div>
+            <div class="slide"><img src="images/imgprojet/imgpro5.jpg" alt="Promotion 4"></div>
+            <div class="slide"><img src="images/imgprojet/imgpro7.webp" alt="Promotion 5"></div>
+            <div class="slide"><img src="images/imgprojet/imgpro3.jpg" alt="Promotion 6"></div>
+        </div>
+    </div>
+</div>
+
+<!-- ===== PROMOTIONS ===== -->
+<section class="section">
+    <div class="section-header">
+        <h2>Promotions</h2>
+        <a href="./pages/corps.html" class="voir-tout">Voir tout -></a>
+    </div>
+    <div class="product-grid">
+
+        <div class="product-card">
+            <img class="product-card-img" src="images/imgprojet/soleilbiafine.jpeg" alt="Soleil Biafine">
+            <div class="product-brand">Biafine</div>
+            <div class="product-name">Soleil Biafine</div>
+            <div class="product-desc">Émulsion solaire visage SPF50</div>
+            <div class="product-rating">★★★★☆</div>
+            <div class="product-price">
+                <span class="old-price">205dh</span>
+                <span class="new-price">137dh</span>
+            </div>
+            <button class="btn-acheter">Ajouter au panier</button>
+        </div>
+
+        <div class="product-card">
+            <img class="product-card-img" src="images/imgprojet/vichynormadrem.jpeg" alt="Vichy Normaderm">
+            <div class="product-brand">Vichy</div>
+            <div class="product-name">Vichy Normaderm</div>
+            <div class="product-desc">Phytosolution Anti-Imperfections Quotidien</div>
+            <div class="product-rating">★★★★★</div>
+            <div class="product-price">
+                <span class="old-price">290dh</span>
+                <span class="new-price">199dh</span>
+            </div>
+            <button class="btn-acheter">Ajouter au panier</button>
+        </div>
+
+        <div class="product-card">
+            <img class="product-card-img" src="images/imgprojet/conteurplus.jpeg" alt="Contour Plus">
+            <div class="product-brand">Locamed</div>
+            <div class="product-name">Contour Plus</div>
+            <div class="product-desc">Soin contour yeux et lèvres</div>
+            <div class="product-rating">★★★☆☆</div>
+            <div class="product-price">
+                <span class="old-price">255dh</span>
+                <span class="new-price">150dh</span>
+            </div>
+            <button class="btn-acheter">Ajouter au panier</button>
+        </div>
+
+        <div class="product-card">
+            <img class="product-card-img" src="images/imgprojet/novexpert.jpeg" alt="Novexpert">
+            <div class="product-brand">Novexpert</div>
+            <div class="product-name">Novexpert Vitamine C</div>
+            <div class="product-desc">Mousse Nettoyante Vitamine C</div>
+            <div class="product-rating">★★★★☆</div>
+            <div class="product-price">
+                <span class="old-price">650dh</span>
+                <span class="new-price">565dh</span>
+            </div>
+            <button class="btn-acheter">Ajouter au panier</button>
+        </div>
+
+        <div class="product-card">
+            <img class="product-card-img" src="images/imgprojet/puractil.jpeg" alt="Puractil">
+            <div class="product-brand">Puractil</div>
+            <div class="product-name">Puractil Triple Action</div>
+            <div class="product-desc">Cheveux, peau & ongles — vitamines B & biotine</div>
+            <div class="product-rating">★★★☆☆</div>
+            <div class="product-price">
+                <span class="old-price">150dh</span>
+                <span class="new-price">95dh</span>
+            </div>
+            <button class="btn-acheter">Ajouter au panier</button>
+        </div>
+
+        <div class="product-card">
+            <img class="product-card-img" src="images/imgprojet/vichybb.jpeg" alt="Vichy BB">
+            <div class="product-brand">Vichy</div>
+            <div class="product-name">Vichy BB SPF50</div>
+            <div class="product-desc">BB Teintée/Invisible SPF50 + lait apaisant offert</div>
+            <div class="product-rating">★★★★☆</div>
+            <div class="product-price">
+                <span class="old-price">200dh</span>
+                <span class="new-price">165dh</span>
+            </div>
+            <button class="btn-acheter">Ajouter au panier</button>
+        </div>
+
+        <div class="product-card">
+            <img class="product-card-img" src="images/imgprojet/vitis gingival.jpeg" alt="Vitis Gingival">
+            <div class="product-brand">Vitis</div>
+            <div class="product-name">Vitis Gingival</div>
+            <div class="product-desc">Pack bain de bouche + brosse à dents + dentifrice</div>
+            <div class="product-rating">★★★★☆</div>
+            <div class="product-price">
+                <span class="old-price">80dh</span>
+                <span class="new-price">60dh</span>
+            </div>
+            <button class="btn-acheter">Ajouter au panier</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- ===== NOS MARQUES ===== -->
+<section class="section" style="padding-top: 0;">
+    <div class="section-header">
+        <h2>Nos Marques</h2>
+    </div>
+    <div class="brands-grid">
+        <div class="brand-chip"><img src="images/imgprojet/avene.png" alt="Avène"></div>
+        <div class="brand-chip"><img src="images/imgprojet/laino.png" alt="Laino"></div>
+        <div class="brand-chip"><img src="images/imgprojet/filorga.jpg" alt="Filorga"></div>
+        <div class="brand-chip"><img src="images/imgprojet/gilbert.webp" alt="Gilbert"></div>
+        <div class="brand-chip"><img src="images/imgprojet/dodie.jpg" alt="Dodie"></div>
+        <div class="brand-chip"><img src="images/imgprojet/hyfac.png" alt="Hyfac"></div>
+        <div class="brand-chip"><img src="images/imgprojet/philips.png" alt="Philips"></div>
+        <div class="brand-chip"><img src="images/imgprojet/mam.jpg" alt="MAM"></div>
+        <div class="brand-chip"><img src="images/imgprojet/phyto.png" alt="Phyto"></div>
+        <div class="brand-chip"><img src="images/imgprojet/svr.png" alt="SVR"></div>
+        <div class="brand-chip"><img src="images/imgprojet/laroche.png" alt="La Roche-Posay"></div>
+        <div class="brand-chip"><img src="images/imgprojet/neutradem.jpg" alt="Neutraderm"></div>
+        <div class="brand-chip"><img src="images/imgprojet/imgmark (2).png" alt="Oral-B"></div>
+        <div class="brand-chip"><img src="images/imgprojet/cavaillés.png" alt="Cavaillès"></div>
+    </div>
+</section>
+
+<!-- ===== INFO BAR ===== -->
+<div class="info-bar">
+    <div class="info-item">
+        <div class="info-icon">
+            <img src="images/imgprojet/logo-removebg-preview (2).png" alt="Experts">
+        </div>
+        <div>
+            <div class="info-title">Nos Experts</div>
+            <div class="info-sub">Pharmaciens & dermo-conseillères</div>
+        </div>
+    </div>
+    <div class="info-item">
+        <div class="info-icon">
+            <img src="images/imgprojet/levraison.png" alt="Livraison">
+        </div>
+        <div>
+            <div class="info-title">0 DH Livraison</div>
+            <div class="info-sub">Dès 200dh d'achat</div>
+        </div>
+    </div>
+    <div class="info-item">
+        <div class="info-icon">
+            <img src="images/imgprojet/logopersonne.png" alt="Paiement">
+        </div>
+        <div>
+            <div class="info-title">Paiement Sécurisé</div>
+            <div class="info-sub">CMI & PayZone acceptés</div>
+        </div>
+    </div>
+    <div class="info-item">
+        <div class="info-icon">
+            <img src="images/imgprojet/117641.png" alt="Retours">
+        </div>
+        <div>
+            <div class="info-title">Retours Faciles</div>
+            <div class="info-sub">Sous 14 jours</div>
+        </div>
+    </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+    <div class="footer-grid">
+
+        <!-- À propos -->
+        <div class="footer-col">
+            <img src="images/imgprojet/logoksarpara-removebg-preview.png" alt="KsarPara" class="footer-logo">
+            <h4>KsarPara</h4>
+            <p>Grand site e-commerce de livraison de produits parapharmacie au Maroc, avec plus de 10 000 articles. Livraison partout : Rabat, Casablanca, Tanger, Fès, Larache...</p>
+        </div>
+
+        <!-- Liens utiles -->
+        <div class="footer-col">
+            <h4>ksarpara.ma</h4>
+            <ul>
+                <li><a href="#">Conditions Générales de Vente</a></li>
+                <li><a href="#">Livraison</a></li>
+                <li><a href="#">Paiement Sécurisé</a></li>
+                <li><a href="#">Mentions Légales</a></li>
+                <li><a href="#">À propos de nous</a></li>
+                <li><a href="#">Notre Blog</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-col">
+            <h4>Nous Contacter</h4>
+            <div class="footer-contact-item">
+                <img src="images/imgprojet/home.png" alt="">
+                <span>179 hay sidi kamel, route Rabat, Ksar El-Kébir</span>
+            </div>
+            <div class="footer-contact-item">
+                <img src="images/imgprojet/tele-removebg-preview (1).png" alt="">
+                <span>0650339307</span>
+            </div>
+            <div class="footer-contact-item">
+                <img src="images/imgprojet/images-removebg-preview (1).png" alt="">
+                <span>contact@ksarpara.ma</span>
+            </div>
+        </div>
+
+        <!-- Localisation -->
+        <div class="footer-col">
+            <h4>Localisation</h4>
+            <div class="footer-map">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3236.1949174931184!2d-5.9064546!3d34.9920414!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd0a4d705ee71e09%3A0x137d46a73822f512!2sKsar%20Para!5e0!3m2!1sen!2sma!4v1699727528531!5m2!1sen!2sma"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Localisation KsarPara">
+                </iframe>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer bottom -->
+    <div class="footer-bottom">
+        <p>© 2024 ksarpara.ma — Tous droits réservés</p>
+        <div class="social-links">
+            <a href="https://www.facebook.com/achraf.elberjy" class="social-link">f</a>
+            <a href="https://www.linkedin.com/in/achraf-el-berjy/" class="social-link">in</a>
+            <a href="https://www.instagram.com/_achraf_elberjy_/" class="social-link">ig</a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Compte — KsarPara</title>
+    <link rel="icon" type="image/png" href="../images/imgprojet/logoksarpara-removebg-preview.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/stylecompt.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header">
+    <div class="header-topbar">
+        <a href="../index.html" class="logo">Ksar<span>Para</span></a>
+        <nav class="top-nav">
+            <a href="contact.html"><img src="../images/imgprojet/logocontaaact-removebg-preview.png" alt=""><span>Nous contacter</span></a>
+            <a href="compte.html"><img src="../images/imgprojet/logopersonne.png" alt=""><span>Mon compte</span></a>
+            <a href="panier.html"><img src="../images/imgprojet/117641.png" alt=""><span>Mon panier</span><span class="cart-badge">0</span></a>
+        </nav>
+    </div>
+    <div class="search-row">
+        <div class="search-wrapper">
+            <svg class="search-icon" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="9" cy="9" r="6" stroke="white" stroke-width="1.8"/>
+                <path d="M13.5 13.5L17 17" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <input type="text" placeholder="Rechercher un produit, une marque...">
+        </div>
+        <button class="search-btn">Rechercher</button>
+    </div>
+    <nav class="category-nav">
+        <a href="../index.html"><img src="../images/imgprojet/home.png" alt="Accueil"> Accueil</a>
+        <a href="visage.html">Visage</a>
+        <a href="corps.html">Corps</a>
+        <a href="cheveux.html">Cheveux</a>
+        <a href="dentaire.html">Dentaire</a>
+        <a href="solaire.html">Solaire</a>
+        <a href="bebe.html">Bébé</a>
+        <a href="aromatherapie.html">Aromathérapie</a>
+        <a href="naturel-bio.html">Naturel-Bio</a>
+    </nav>
+</header>
+
+<!-- ===== PAGE BANNER ===== -->
+<div class="page-banner">
+    <div class="page-banner-icon">👤</div>
+    <div>
+        <h1>Mon Compte</h1>
+        <p>Connectez-vous ou créez votre espace personnel</p>
+    </div>
+</div>
+
+<!-- ===== BREADCRUMB ===== -->
+<div class="breadcrumb">
+    <a href="../index.html">Accueil</a>
+    <span>/</span>
+    <span>Mon Compte</span>
+</div>
+
+<!-- ===== COMPTE CONTENT ===== -->
+<div class="compte-content">
+
+    <!-- Nouveau client -->
+    <div class="account-card register">
+        <span class="card-badge new">Nouveau client</span>
+        <h2 class="card-title">Créer un compte</h2>
+        <p class="card-desc">Rejoignez ksarpara.ma et profitez d'une expérience d'achat personnalisée, rapide et sécurisée.</p>
+
+        <div class="avantages">
+            <div class="avantage-item"><div class="avantage-check">✓</div>Suivi de vos commandes en temps réel</div>
+            <div class="avantage-item"><div class="avantage-check">✓</div>Historique de vos achats</div>
+            <div class="avantage-item"><div class="avantage-check">✓</div>Accès aux offres exclusives membres</div>
+            <div class="avantage-item"><div class="avantage-check">✓</div>Livraison gratuite dès 200dh</div>
+        </div>
+
+        <div class="form-group">
+            <label for="reg-nom">Nom complet</label>
+            <input type="text" id="reg-nom" placeholder="Votre nom et prénom">
+        </div>
+        <div class="form-group">
+            <label for="reg-email">Adresse e-mail</label>
+            <input type="email" id="reg-email" placeholder="votre@email.com">
+        </div>
+        <div class="form-group">
+            <label for="reg-tel">Téléphone</label>
+            <input type="tel" id="reg-tel" placeholder="06 XX XX XX XX">
+        </div>
+        <div class="form-group">
+            <label for="reg-password">Mot de passe</label>
+            <div class="password-wrapper">
+                <input type="password" id="reg-password" placeholder="Minimum 8 caractères">
+                <button class="toggle-password" type="button" onclick="togglePwd('reg-password', this)">👁</button>
+            </div>
+        </div>
+
+        <button type="button" class="btn-secondary">Créer mon compte →</button>
+        <p class="switch-mode">Déjà client ? <a href="#login-section">Se connecter</a></p>
+    </div>
+
+    <!-- Client existant -->
+    <div class="account-card login" id="login-section">
+        <span class="card-badge existing">Client enregistré</span>
+        <h2 class="card-title">Se connecter</h2>
+        <p class="card-desc">Accédez à votre espace personnel pour retrouver vos commandes et votre liste de souhaits.</p>
+
+        <div class="form-group">
+            <label for="login-email">Adresse e-mail</label>
+            <input type="email" id="login-email" placeholder="votre@email.com">
+        </div>
+        <div class="form-group">
+            <label for="login-password">Mot de passe</label>
+            <div class="password-wrapper">
+                <input type="password" id="login-password" placeholder="Votre mot de passe">
+                <button class="toggle-password" type="button" onclick="togglePwd('login-password', this)">👁</button>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="remember-group">
+                <input type="checkbox" id="remember">
+                <label for="remember">Se souvenir de moi</label>
+            </div>
+            <a href="#" class="forgot-link">Mot de passe oublié ?</a>
+        </div>
+
+        <button type="button" class="btn-primary">Se connecter →</button>
+
+        <div class="divider"><span>ou continuer avec</span></div>
+
+        <div class="social-login">
+            <button class="social-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+                Google
+            </button>
+            <button class="social-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="#1877F2" xmlns="http://www.w3.org/2000/svg"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                Facebook
+            </button>
+        </div>
+
+        <p class="switch-mode">Pas encore de compte ? <a href="#">Créer un compte</a></p>
+    </div>
+
+</div>
+
+<!-- ===== INFO BAR ===== -->
+<div class="info-bar">
+    <div class="info-item">
+        <div class="info-icon"><img src="../images/imgprojet/logo-removebg-preview (2).png" alt="Experts"></div>
+        <div><div class="info-title">Nos Experts</div><div class="info-sub">Pharmaciens & dermo-conseillères</div></div>
+    </div>
+    <div class="info-item">
+        <div class="info-icon"><img src="../images/imgprojet/levraison.png" alt="Livraison"></div>
+        <div><div class="info-title">0 DH Livraison</div><div class="info-sub">Dès 200dh d'achat</div></div>
+    </div>
+    <div class="info-item">
+        <div class="info-icon"><img src="../images/imgprojet/logopersonne.png" alt="Paiement"></div>
+        <div><div class="info-title">Paiement Sécurisé</div><div class="info-sub">CMI & PayZone acceptés</div></div>
+    </div>
+    <div class="info-item">
+        <div class="info-icon"><img src="../images/imgprojet/117641.png" alt="Retours"></div>
+        <div><div class="info-title">Retours Faciles</div><div class="info-sub">Sous 14 jours</div></div>
+    </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+    <div class="footer-grid">
+        <div class="footer-col">
+            <img src="../images/imgprojet/logoksarpara-removebg-preview.png" alt="KsarPara" class="footer-logo">
+            <h4>KsarPara</h4>
+            <p>Grand site e-commerce de livraison de produits parapharmacie au Maroc, avec plus de 10 000 articles.</p>
+        </div>
+        <div class="footer-col">
+            <h4>ksarpara.ma</h4>
+            <ul>
+                <li><a href="#">Conditions Générales de Vente</a></li>
+                <li><a href="#">Livraison</a></li>
+                <li><a href="#">Paiement Sécurisé</a></li>
+                <li><a href="#">Mentions Légales</a></li>
+                <li><a href="#">À propos de nous</a></li>
+                <li><a href="#">Notre Blog</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Nous Contacter</h4>
+            <div class="footer-contact-item"><img src="../images/imgprojet/home.png" alt=""><span>179 hay sidi kamel, route Rabat, Ksar El-Kébir</span></div>
+            <div class="footer-contact-item"><img src="../images/imgprojet/tele-removebg-preview (1).png" alt=""><span>0650339307</span></div>
+            <div class="footer-contact-item"><img src="../images/imgprojet/images-removebg-preview (1).png" alt=""><span>contact@ksarpara.ma</span></div>
+        </div>
+        <div class="footer-col">
+            <h4>Localisation</h4>
+            <div class="footer-map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3236.1949174931184!2d-5.9064546!3d34.9920414!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd0a4d705ee71e09%3A0x137d46a73822f512!2sKsar%20Para!5e0!3m2!1sen!2sma!4v1699727528531!5m2!1sen!2sma" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2024 ksarpara.ma — Tous droits réservés</p>
+        <div class="social-links">
+            <a href="https://www.facebook.com/achraf.elberjy" class="social-link">f</a>
+            <a href="https://www.linkedin.com/in/achraf-el-berjy/" class="social-link">in</a>
+            <a href="https://www.instagram.com/_achraf_elberjy_/" class="social-link">ig</a>
+        </div>
+    </div>
+</footer>
+
+<script>
+    function togglePwd(inputId, btn) {
+        const input = document.getElementById(inputId);
+        if (input.type === 'password') {
+            input.type = 'text';
+            btn.textContent = '🙈';
+        } else {
+            input.type = 'password';
+            btn.textContent = '👁';
+        }
+    }
+</script>
+
+</body>
+</html>

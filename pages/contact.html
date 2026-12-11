@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nous Contacter — KsarPara</title>
+    <link rel="icon" type="image/png" href="../images/imgprojet/logoksarpara-removebg-preview.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/stylecontact.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header">
+    <div class="header-topbar">
+        <a href="../index.html" class="logo">Ksar<span>Para</span></a>
+        <nav class="top-nav">
+            <a href="contact.html"><img src="../images/imgprojet/logocontaaact-removebg-preview.png" alt=""><span>Nous contacter</span></a>
+            <a href="compte.html"><img src="../images/imgprojet/logopersonne.png" alt=""><span>Mon compte</span></a>
+            <a href="panier.html"><img src="../images/imgprojet/117641.png" alt=""><span>Mon panier</span><span class="cart-badge">0</span></a>
+        </nav>
+    </div>
+    <div class="search-row">
+        <div class="search-wrapper">
+            <svg class="search-icon" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="9" cy="9" r="6" stroke="white" stroke-width="1.8"/>
+                <path d="M13.5 13.5L17 17" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <input type="text" placeholder="Rechercher un produit, une marque...">
+        </div>
+        <button class="search-btn">Rechercher</button>
+    </div>
+    <nav class="category-nav">
+        <a href="../index.html"><img src="../images/imgprojet/home.png" alt="Accueil"> Accueil</a>
+        <a href="visage.html">Visage</a>
+        <a href="corps.html">Corps</a>
+        <a href="cheveux.html">Cheveux</a>
+        <a href="dentaire.html">Dentaire</a>
+        <a href="solaire.html">Solaire</a>
+        <a href="bebe.html">Bébé</a>
+        <a href="aromatherapie.html">Aromathérapie</a>
+        <a href="naturel-bio.html">Naturel-Bio</a>
+    </nav>
+</header>
+
+<!-- ===== PAGE BANNER ===== -->
+<div class="page-banner">
+    <div class="page-banner-icon">✉️</div>
+    <div>
+        <h1>Nous Contacter</h1>
+        <p>Notre équipe est disponible pour vous aider</p>
+    </div>
+</div>
+
+<!-- ===== BREADCRUMB ===== -->
+<div class="breadcrumb">
+    <a href="../index.html">Accueil</a>
+    <span>/</span>
+    <span>Contact</span>
+</div>
+
+<!-- ===== CONTACT CONTENT ===== -->
+<div class="contact-content">
+
+    <!-- Formulaire -->
+    <div class="contact-form-card">
+        <h2 class="card-title">Envoyez-nous un message</h2>
+        <p class="card-subtitle">Nous vous répondrons dans les plus brefs délais, généralement sous 24h.</p>
+
+        <div class="form-group">
+            <label for="subject">Sujet de votre demande</label>
+            <select id="subject" name="subject">
+                <option value="">Sélectionner un sujet...</option>
+                <option value="service-client">Service client</option>
+                <option value="commande">Suivi de commande</option>
+                <option value="produit">Question produit</option>
+                <option value="support-technique">Support technique</option>
+                <option value="autres">Autres</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="nom">Votre nom complet</label>
+            <input type="text" id="nom" name="nom" placeholder="Ex : Ahmed Benali">
+        </div>
+
+        <div class="form-group">
+            <label for="email">Adresse e-mail</label>
+            <input type="email" id="email" name="email" placeholder="votre@email.com">
+        </div>
+
+        <div class="form-group">
+            <label for="tel">Téléphone (optionnel)</label>
+            <input type="tel" id="tel" name="tel" placeholder="06 XX XX XX XX">
+        </div>
+
+        <div class="form-group">
+            <label>Pièce jointe (optionnel)</label>
+            <div class="file-upload-area" onclick="document.getElementById('file-input').click()">
+                <div class="file-upload-icon">📎</div>
+                <p>Glissez un fichier ici ou cliquez pour sélectionner</p>
+                <span class="file-upload-btn">Choisir un fichier</span>
+                <input type="file" id="file-input" name="attachment">
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="message">Votre message</label>
+            <textarea id="message" name="message" placeholder="Comment pouvons-nous vous aider ?"></textarea>
+        </div>
+
+        <div class="form-group">
+            <div class="checkbox-group">
+                <input type="checkbox" id="terms" name="terms">
+                <label for="terms">J'accepte que mes données soient traitées pour répondre à ma demande, conformément à la politique de confidentialité de ksarpara.ma.</label>
+            </div>
+        </div>
+
+        <button type="button" class="submit-btn">Envoyer le message →</button>
+    </div>
+
+    <!-- Informations de contact -->
+    <div class="contact-info-card">
+
+        <div class="info-card">
+            <h3>Nos Coordonnées</h3>
+            <p>ksarpara.ma est un grand site e-commerce de livraison de produits parapharmacie au Maroc, avec plus de 10 000 articles.</p>
+
+            <div class="contact-detail">
+                <div class="contact-detail-icon"><img src="../images/imgprojet/home.png" alt="Adresse"></div>
+                <div>
+                    <div class="contact-detail-label">Adresse</div>
+                    <div class="contact-detail-value">179 hay sidi kamel, route Rabat<br>Ksar El-Kébir</div>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <div class="contact-detail-icon"><img src="../images/imgprojet/tele-removebg-preview (1).png" alt="Téléphone"></div>
+                <div>
+                    <div class="contact-detail-label">Téléphone</div>
+                    <div class="contact-detail-value">0650 339 307</div>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <div class="contact-detail-icon"><img src="../images/imgprojet/images-removebg-preview (1).png" alt="Email"></div>
+                <div>
+                    <div class="contact-detail-label">E-mail</div>
+                    <div class="contact-detail-value">contact@ksarpara.ma</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="info-card">
+            <h3>Horaires d'ouverture</h3>
+            <p>Notre équipe est disponible pour vous répondre :</p>
+            <div class="hours-grid">
+                <div class="hours-item"><div class="day">Lundi — Vendredi</div><div class="time">9h00 – 19h00</div></div>
+                <div class="hours-item"><div class="day">Samedi</div><div class="time">9h00 – 17h00</div></div>
+                <div class="hours-item"><div class="day">Dimanche</div><div class="time">10h00 – 15h00</div></div>
+                <div class="hours-item"><div class="day">Jours fériés</div><div class="time">Fermé</div></div>
+            </div>
+        </div>
+
+        <div class="map-card">
+            <div class="map-card-header">
+                <h3>📍 Localisation de notre magasin</h3>
+            </div>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3236.1949174931184!2d-5.9064546!3d34.9920414!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd0a4d705ee71e09%3A0x137d46a73822f512!2sKsar%20Para!5e0!3m2!1sen!2sma!4v1699727528531!5m2!1sen!2sma"
+                allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="KsarPara sur Google Maps">
+            </iframe>
+        </div>
+
+    </div>
+</div>
+
+<!-- ===== INFO BAR ===== -->
+<div class="info-bar">
+    <div class="info-item">
+        <div class="info-icon"><img src="../images/imgprojet/logo-removebg-preview (2).png" alt="Experts"></div>
+        <div><div class="info-title">Nos Experts</div><div class="info-sub">Pharmaciens & dermo-conseillères</div></div>
+    </div>
+    <div class="info-item">
+        <div class="info-icon"><img src="../images/imgprojet/levraison.png" alt="Livraison"></div>
+        <div><div class="info-title">0 DH Livraison</div><div class="info-sub">Dès 200dh d'achat</div></div>
+    </div>
+    <div class="info-item">
+        <div class="info-icon"><img src="../images/imgprojet/logopersonne.png" alt="Paiement"></div>
+        <div><div class="info-title">Paiement Sécurisé</div><div class="info-sub">CMI & PayZone acceptés</div></div>
+    </div>
+    <div class="info-item">
+        <div class="info-icon"><img src="../images/imgprojet/117641.png" alt="Retours"></div>
+        <div><div class="info-title">Retours Faciles</div><div class="info-sub">Sous 14 jours</div></div>
+    </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+    <div class="footer-grid">
+        <div class="footer-col">
+            <img src="../images/imgprojet/logoksarpara-removebg-preview.png" alt="KsarPara" class="footer-logo">
+            <h4>KsarPara</h4>
+            <p>Grand site e-commerce de livraison de produits parapharmacie au Maroc, avec plus de 10 000 articles.</p>
+        </div>
+        <div class="footer-col">
+            <h4>ksarpara.ma</h4>
+            <ul>
+                <li><a href="#">Conditions Générales de Vente</a></li>
+                <li><a href="#">Livraison</a></li>
+                <li><a href="#">Paiement Sécurisé</a></li>
+                <li><a href="#">Mentions Légales</a></li>
+                <li><a href="#">À propos de nous</a></li>
+                <li><a href="#">Notre Blog</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Nous Contacter</h4>
+            <div class="footer-contact-item"><img src="../images/imgprojet/home.png" alt=""><span>179 hay sidi kamel, route Rabat, Ksar El-Kébir</span></div>
+            <div class="footer-contact-item"><img src="../images/imgprojet/tele-removebg-preview (1).png" alt=""><span>0650339307</span></div>
+            <div class="footer-contact-item"><img src="../images/imgprojet/images-removebg-preview (1).png" alt=""><span>contact@ksarpara.ma</span></div>
+        </div>
+        <div class="footer-col">
+            <h4>Localisation</h4>
+            <div class="footer-map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3236.1949174931184!2d-5.9064546!3d34.9920414!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd0a4d705ee71e09%3A0x137d46a73822f512!2sKsar%20Para!5e0!3m2!1sen!2sma!4v1699727528531!5m2!1sen!2sma" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2024 ksarpara.ma — Tous droits réservés</p>
+        <div class="social-links">
+            <a href="https://www.facebook.com/achraf.elberjy" class="social-link">f</a>
+            <a href="https://www.linkedin.com/in/achraf-el-berjy/" class="social-link">in</a>
+            <a href="https://www.instagram.com/_achraf_elberjy_/" class="social-link">ig</a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
